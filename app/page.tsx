@@ -42,36 +42,34 @@ export default function Home() {
       </div>
 
       {/* Mode cards */}
-      <div className="w-full max-w-sm space-y-4">
+      <div className="w-full max-w-sm space-y-3">
 
         {/* 대전 모드 — HERO CARD */}
         <Link href="/multi" className="block group">
-          <div className="relative overflow-hidden bg-gradient-to-br from-[#FF9600] to-[#e07000] rounded-3xl p-6 shadow-[0_8px_0_#b55200] active:shadow-[0_3px_0_#b55200] active:translate-y-1 transition-all cursor-pointer">
-            {/* Sheen */}
+          <div className="relative overflow-hidden bg-gradient-to-br from-[#FF9600] to-[#e07000] rounded-3xl p-8 shadow-[0_10px_0_#b55200] active:shadow-[0_3px_0_#b55200] active:translate-y-1.5 transition-all cursor-pointer">
             <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent rounded-3xl pointer-events-none" />
-            {/* Background pattern */}
-            <div className="absolute top-0 right-0 text-[120px] leading-none opacity-10 -mt-4 -mr-4 select-none">⚔️</div>
+            <div className="absolute top-0 right-0 text-[160px] leading-none opacity-10 -mt-6 -mr-6 select-none">⚔️</div>
 
             <div className="relative">
-              <div className="flex items-center gap-2 mb-1">
+              <div className="flex items-center gap-2 mb-2">
                 <span className="bg-white/25 text-white text-xs font-black px-2 py-0.5 rounded-full uppercase tracking-wide">멀티플레이어</span>
                 <span className="bg-white/25 text-white text-xs font-black px-2 py-0.5 rounded-full animate-pulse">🔴 실시간</span>
               </div>
-              <div className="flex items-center gap-3 mt-3 mb-4">
-                <span className="text-5xl">⚔️</span>
+              <div className="flex items-center gap-4 mt-4 mb-5">
+                <span className="text-7xl">⚔️</span>
                 <div>
-                  <h2 className="text-white font-black text-2xl leading-tight">대전 모드</h2>
-                  <p className="text-white/80 text-sm">친구와 실시간 배틀!</p>
+                  <h2 className="text-white font-black text-4xl leading-tight">대전 모드</h2>
+                  <p className="text-white/80 text-base mt-1">친구와 실시간 배틀!</p>
                 </div>
               </div>
-              <div className="flex gap-2 text-xs text-white/70 mb-4">
+              <div className="flex gap-3 text-sm text-white/70 mb-5">
                 <span>👥 2~4명</span>
                 <span>•</span>
                 <span>💥 실시간 슈팅</span>
                 <span>•</span>
                 <span>🏆 랭킹</span>
               </div>
-              <div className="bg-white text-[#FF9600] font-black text-base rounded-2xl py-3 text-center shadow-sm group-hover:bg-[#fff8f0] transition-colors">
+              <div className="bg-white text-[#FF9600] font-black text-lg rounded-2xl py-4 text-center shadow-sm group-hover:bg-[#fff8f0] transition-colors">
                 지금 바로 대전 시작 →
               </div>
             </div>
@@ -80,27 +78,20 @@ export default function Home() {
 
         {/* 혼자하기 */}
         <button onClick={() => setShowGame(true)} className="block w-full group">
-          <div className="relative overflow-hidden bg-gradient-to-br from-[#1CB0F6] to-[#0e8fc4] rounded-3xl p-6 shadow-[0_8px_0_#0a6a93] active:shadow-[0_3px_0_#0a6a93] active:translate-y-1 transition-all cursor-pointer">
+          <div className="relative overflow-hidden bg-gradient-to-br from-[#1CB0F6] to-[#0e8fc4] rounded-3xl p-5 shadow-[0_6px_0_#0a6a93] active:shadow-[0_2px_0_#0a6a93] active:translate-y-1 transition-all cursor-pointer">
             <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent rounded-3xl pointer-events-none" />
-            <div className="absolute top-0 right-0 text-[120px] leading-none opacity-10 -mt-4 -mr-4 select-none">🎯</div>
+            <div className="absolute top-0 right-0 text-[90px] leading-none opacity-10 -mt-3 -mr-3 select-none">🎯</div>
 
             <div className="relative">
               <div className="flex items-center gap-2 mb-1">
                 <span className="bg-white/25 text-white text-xs font-black px-2 py-0.5 rounded-full uppercase tracking-wide">싱글플레이어</span>
               </div>
-              <div className="flex items-center gap-3 mt-3 mb-4">
-                <span className="text-5xl">🎯</span>
+              <div className="flex items-center gap-3 mt-2 mb-3">
+                <span className="text-4xl">🎯</span>
                 <div>
-                  <h2 className="text-white font-black text-2xl leading-tight">혼자하기</h2>
+                  <h2 className="text-white font-black text-xl leading-tight">혼자하기</h2>
                   <p className="text-white/80 text-sm">내 페이스로 연습!</p>
                 </div>
-              </div>
-              <div className="flex gap-2 text-xs text-white/70 mb-4">
-                <span>👤 1인</span>
-                <span>•</span>
-                <span>🎮 싱글 모드</span>
-                <span>•</span>
-                <span>📈 실력 향상</span>
               </div>
               <div className="bg-white text-[#1CB0F6] font-black text-base rounded-2xl py-3 text-center shadow-sm group-hover:bg-[#f0f8ff] transition-colors">
                 혼자 시작하기 →
