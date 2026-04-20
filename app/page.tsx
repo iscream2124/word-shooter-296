@@ -18,7 +18,7 @@ export default function Home() {
         </button>
         <Link
           href="/multi"
-          className="absolute top-4 right-4 z-50 bg-[#FF9600] hover:bg-[#e08800] text-white font-black text-sm px-4 py-2 rounded-full shadow-[0_4px_0_#b56a00] active:shadow-[0_1px_0_#b56a00] active:translate-y-0.5 transition-all"
+          className="absolute top-4 right-4 z-50 bg-[#FF9600] hover:bg-[#e08800] text-white font-black text-base px-5 py-3 rounded-full shadow-[0_5px_0_#b56a00] active:shadow-[0_1px_0_#b56a00] active:translate-y-0.5 transition-all"
         >
           ⚔️ 대전 모드
         </Link>
@@ -46,30 +46,30 @@ export default function Home() {
 
         {/* 대전 모드 — HERO CARD */}
         <Link href="/multi" className="block group">
-          <div className="relative overflow-hidden bg-gradient-to-br from-[#FF9600] to-[#e07000] rounded-3xl p-8 shadow-[0_10px_0_#b55200] active:shadow-[0_3px_0_#b55200] active:translate-y-1.5 transition-all cursor-pointer">
-            <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent rounded-3xl pointer-events-none" />
-            <div className="absolute top-0 right-0 text-[160px] leading-none opacity-10 -mt-6 -mr-6 select-none">⚔️</div>
+          <div className="relative overflow-hidden bg-gradient-to-br from-[#FF9600] to-[#c85a00] rounded-3xl p-10 shadow-[0_14px_0_#8a3800] active:shadow-[0_4px_0_#8a3800] active:translate-y-2.5 transition-all cursor-pointer">
+            <div className="absolute inset-0 bg-gradient-to-br from-white/25 to-transparent rounded-3xl pointer-events-none" />
+            <div className="absolute top-0 right-0 text-[220px] leading-none opacity-10 -mt-8 -mr-8 select-none">⚔️</div>
 
             <div className="relative">
-              <div className="flex items-center gap-2 mb-2">
-                <span className="bg-white/25 text-white text-xs font-black px-2 py-0.5 rounded-full uppercase tracking-wide">멀티플레이어</span>
-                <span className="bg-white/25 text-white text-xs font-black px-2 py-0.5 rounded-full animate-pulse">🔴 실시간</span>
+              <div className="flex items-center gap-2 mb-3">
+                <span className="bg-white/30 text-white text-sm font-black px-3 py-1 rounded-full uppercase tracking-wide">멀티플레이어</span>
+                <span className="bg-white/30 text-white text-sm font-black px-3 py-1 rounded-full animate-pulse">🔴 실시간</span>
               </div>
-              <div className="flex items-center gap-4 mt-4 mb-5">
-                <span className="text-7xl">⚔️</span>
+              <div className="flex items-center gap-5 mt-5 mb-6">
+                <span className="text-8xl drop-shadow-lg">⚔️</span>
                 <div>
-                  <h2 className="text-white font-black text-4xl leading-tight">대전 모드</h2>
-                  <p className="text-white/80 text-base mt-1">친구와 실시간 배틀!</p>
+                  <h2 className="text-white font-black text-5xl leading-tight drop-shadow">대전 모드</h2>
+                  <p className="text-white/90 text-lg mt-2 font-bold">친구와 실시간 배틀!</p>
                 </div>
               </div>
-              <div className="flex gap-3 text-sm text-white/70 mb-5">
+              <div className="flex gap-3 text-base text-white/80 mb-6 font-semibold">
                 <span>👥 2~4명</span>
                 <span>•</span>
                 <span>💥 실시간 슈팅</span>
                 <span>•</span>
                 <span>🏆 랭킹</span>
               </div>
-              <div className="bg-white text-[#FF9600] font-black text-lg rounded-2xl py-4 text-center shadow-sm group-hover:bg-[#fff8f0] transition-colors">
+              <div className="bg-white text-[#FF9600] font-black text-xl rounded-2xl py-5 text-center shadow-md group-hover:bg-[#fff8f0] transition-colors">
                 지금 바로 대전 시작 →
               </div>
             </div>
